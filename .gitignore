@@ -1,0 +1,8 @@
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Claude
+.claude
+CLAUDE.md
