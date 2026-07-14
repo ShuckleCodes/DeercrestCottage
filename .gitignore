@@ -1,0 +1,15 @@
+.claude/
+Thumbs.db
+.DS_Store
+*.tmp
+
+# Video files (too large for GitHub)
+*.[mM][pP]4
+*.[mM][oO][vV]
+*.[mM]4[vV]
+*.[mM][kK][vV]
+*.[aA][vV][iI]
+*.[wW][eE][bB][mM]
+*.[wW][mM][vV]
+*.[mM][pP][gG]
+*.[mM][pP][eE][gG]
